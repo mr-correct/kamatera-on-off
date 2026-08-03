@@ -1,0 +1,15 @@
+{
+  "name": "kamatera-on-off",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/kamatera-power.mjs",
+    "start-instance": "node scripts/kamatera-power.mjs on",
+    "stop-instance": "node scripts/kamatera-power.mjs off",
+    "check": "node --check scripts/kamatera-power.mjs"
+  }
+}
